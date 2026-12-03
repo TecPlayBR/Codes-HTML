@@ -1,0 +1,555 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.clear {
+    clear: both;
+}
+
+.container {
+    max-width: 1400px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+html,body {
+    height: 100%;
+    background-color: #ffffff;
+}
+
+.logo img{
+    float: left;
+    width: 236px;
+    height: auto;
+}
+
+/* Header Styles */
+
+header {
+    padding: 20px 2%;
+}
+
+header nav{
+    float: right;
+}
+
+header nav ul{
+    padding: 8px 0;
+    list-style-type: none;
+}
+
+header nav ul li{
+    font-size: 16px;
+    display: inline-block;
+    margin-left: 15px;
+    padding: 8px 0px;
+    text-transform: uppercase;
+}
+
+header nav ul li a{
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+/* Menu mobile: só o ícone, aparece até 768px */
+
+nav.menu-mobile {
+    float: right;
+    width: 28px;
+    height: 28px;
+    margin-top: 7px;
+    cursor: pointer;
+    background-image: url('../imagens/menu-mobile.png');
+    background-size: 100% 100%;
+    display: none;
+}
+
+nav.menu-mobile ul {
+    display: none;
+    z-index: 999;
+    text-align: center;
+    width: 100%;
+    position: absolute;
+    left: 0;
+    top: 60px;
+    background-color: white;
+}
+
+nav.menu-mobile ul li {
+    display: block;
+    margin-left: 0;
+    padding: 10px 0;
+}
+
+/* Section Styles Mosaico*/
+section {
+    max-width: 1400px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+section.mosaico {
+    overflow: auto;
+}
+
+.mosaico-item {
+    float: left;
+    width: calc(100% / 6);
+}
+
+.mosaico-img-item {
+    width: 100%;
+    padding-top: 100%;
+    background-color: #ccc;
+    border: 5px solid #ffffff;
+    /*Adiciona a imagem de fundo ao mosaico */
+    background-image: url('../imagens/odont-1.png');
+    background-size: cover;
+    background-position: center;
+}
+
+/* Section Styles Services */
+
+section.services {
+    display: flex;
+    justify-content: center;
+}
+
+section.services > .container-services {
+	max-width: 800px;
+	display: flex;
+	align-items: center; 
+	position: relative;
+	top:-30px;
+	text-align: center;
+}
+
+section.services > .container-services .box-services {
+    background-image: url('../imagens/icon_dente.png');
+	background-size: 18px 18px;
+	background-position: center calc(100% - 5px);
+	background-repeat: no-repeat;
+}
+section.services > .container-services .box-services h2{
+	color: white;
+	font-weight: normal;
+	font-size: 15px;
+	text-transform: uppercase;
+}
+section.services > .container-services .box-services p {
+	color: white;
+	margin-top:8px;
+	font-weight: normal;
+	font-size: 12px;
+}
+
+section.services > .container-services .box-services:nth-of-type(1) {
+    width: 30%;
+    padding: 30px 2%;
+    background-color: #576975;
+}
+
+section.services > .container-services .box-services:nth-of-type(2) {
+    width: 40%;
+    padding: 45px 2%;
+    background-color: #688293;
+	background-image: none;
+}
+
+section.services > .container-services .box-services:nth-of-type(3) {
+    width: 30%;
+    padding: 30px 2%;
+    background-color: #576975;
+}
+
+/* Section Styles Professional */
+
+section.professional {
+    max-width: 1400px;
+    width: 100%;
+    margin: 110px auto;
+    padding: 10px 2%;
+    /* O espaço reservado à esquerda (padding-left) tem que ser maior que a largura da foto (background-size) */
+    padding-left: 330px;
+    text-align: left;
+    background-image: url('../imagens/dentista.png');
+    background-position: left;
+    background-repeat: no-repeat;
+    background-size: 320px auto;
+}
+
+section.professional .container-professional {
+    max-width: 800px;
+    margin: 15px auto;
+}
+
+section.professional .container-professional h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+section.professional .container-professional p {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+/* Section Styles Videos */
+
+section.videos {
+    padding: 50px 0;
+}
+
+section.videos .box-video {
+    float: left;
+    width: 33.3%;
+    position: relative;
+    border: 5px solid white;
+    padding-top: calc(33.3% * 0.6);
+}
+
+section.videos iframe {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/* Section Styles Tratamentos */
+
+section.tratamentos {
+    padding: 70px 0;
+}
+
+section.tratamentos > h2 {
+    color: #698293;
+    text-align: center;
+    font-size: 18px;
+}
+
+section.tratamentos > .container {
+    padding: 80px 0;
+}
+
+section.tratamentos .tratamento-container {
+    float: left;
+    width: 33.3%;
+}
+
+.tratamento-single {
+    padding: 20px;
+}
+
+.tratamento-single h2 {
+    font-size: 18px;
+    color: #737373;
+}
+
+.tratamento-single p {
+    padding: 10px 0;
+    font-size: 13px;
+    color: #b4b4b4;
+}
+
+/* Section Styles Depoimentos */
+
+section.depoimentos > h2 {
+    color: #698293;
+    text-align: center;
+    font-size: 18px;
+}
+
+section.depoimentos > .container {
+    padding: 40px 0;
+    max-width: 400px;
+}
+
+section.depoimentos .depoimento-single {
+    text-align: center;
+    width: 100%;
+    padding: 0 2%;
+}
+
+.depoimento-single quote {
+    font-size: 15px;
+    color: #b4b4b4;
+}
+
+.depoimento-single .nome-depoimento {
+    padding: 19px 0;
+}
+
+.nome-depoimento img {
+    width: 32px;
+    height: 32px;
+    border-radius: 16px;
+}
+
+.nome-depoimento span {
+    position: relative;
+    top: 4px;
+    font-size: 13px;
+    color: #b4b4b4;
+    display: inline-block;
+    vertical-align: top;
+}
+
+/* Section Styles Social */
+
+/* As faixas do Instagram e do Facebook vão de ponta a ponta da tela */
+section.social {
+    max-width: none;
+}
+
+.instagram-chamada {
+    float: left;
+    width: 100%;
+    text-align: center;
+    padding: 40px 0;
+    background: #98a5ae;
+}
+
+.instagram-chamada p {
+    line-height: 23px;
+    color: white;
+    padding: 10px 0;
+    font-size: 13px;
+}
+
+.mosaico-social {
+    float: left;
+    width: 100%;
+}
+
+.img-mosaico-single-social {
+    float: left;
+    width: calc(100% / 9);
+    padding-top: calc(100% / 9);
+    background-color: rgb(210,210,210);
+    border: 6px solid white;
+}
+
+.facebook-chamada {
+    float: left;
+    width: 100%;
+    text-align: center;
+    padding: 40px 0;
+    background: #576975;
+}
+
+.facebook-chamada p {
+    line-height: 23px;
+    color: white;
+    padding: 10px 0;
+    font-size: 13px;
+}
+
+/* Section Styles Contato */
+
+section.contato {
+    padding: 60px 2%;
+}
+
+section.contato > h2 {
+    color: #698293;
+    text-align: center;
+    font-size: 18px;
+}
+
+section.contato form {
+    width: 100%;
+    margin: 30px auto;
+    max-width: 500px;
+}
+
+.form-wraper {
+    float: left;
+    padding: 0 10px;
+    margin-top: 10px;
+}
+
+.w100 {
+    width: 100%;
+}
+
+.w50 {
+    width: 50%;
+}
+
+.form-wraper span {
+    font-size: 15px;
+    color: #b4b4b4;
+}
+
+.form-wraper input[type=text] {
+    width: 100%;
+    height: 35px;
+    line-height: 35px;
+    padding-left: 9px;
+    border: 1px solid #dadada;
+    margin-top: 8px;
+}
+
+.form-wraper textarea {
+    width: 100%;
+    margin-top: 8px;
+    padding: 8px;
+    height: 121px;
+    resize: none;
+    border: 1px solid #dadada;
+}
+
+.form-wraper input[type=submit] {
+    width: 100px;
+    display: inline-block;
+    height: 35px;
+    border: 0;
+    background: #688293;
+    color: white;
+    cursor: pointer;
+}
+
+/* Footer Styles */
+
+footer {
+    padding: 40px 2%;
+    background-color: #688293;
+}
+
+footer .container {
+    max-width: 1100px;
+}
+
+footer .footer-block {
+    float: left;
+    width: 33.3%;
+}
+
+.footer-block h2 {
+    color: white;
+    font-weight: normal;
+    font-size: 18px;
+}
+
+.footer-block p {
+    margin-top: 8px;
+    color: white;
+    font-size: 14px;
+}
+
+/* Responsivo */
+
+@media screen and (max-width: 1024px){
+
+    .img-mosaico-single-social {
+        width: calc(100% / 6);
+        padding-top: calc(100% / 6);
+    }
+
+    .mosaico-social > div:nth-of-type(1n+7) {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 768px){
+
+    nav.menu-desktop {
+        display: none;
+    }
+
+    nav.menu-mobile {
+        display: block;
+    }
+
+    /* Serviços: um embaixo do outro */
+    section.services > .container-services {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    section.services > .container-services .box-services:nth-of-type(1) {
+        width: 90%;
+        max-width: 350px;
+    }
+
+    section.services > .container-services .box-services:nth-of-type(2) {
+        width: 94%;
+        max-width: 380px;
+    }
+
+    section.services > .container-services .box-services:nth-of-type(3) {
+        width: 90%;
+        max-width: 350px;
+    }
+
+    /* Profissional: a foto sobe para cima do texto, com 50% da largura.
+       O padding-top abre o espaço onde a foto fica. */
+    section.professional {
+        margin: 50px auto;
+        padding-top: 50%;
+        padding-left: 2%;
+        background-position: top center;
+        background-size: 50% auto;
+    }
+
+    section.videos {
+        text-align: center;
+    }
+
+    section.videos .box-video {
+        float: none;
+        width: 70%;
+        display: inline-block;
+        padding-top: calc(70% * 0.6);
+    }
+
+    .img-mosaico-single-social {
+        width: calc(100% / 3);
+        padding-top: calc(100% / 3);
+    }
+
+    .mosaico-social > div:nth-of-type(1n+4) {
+        display: none;
+    }
+
+    footer {
+        text-align: center;
+    }
+
+    footer .footer-block {
+        float: none;
+        width: 100%;
+        margin: 30px 0;
+    }
+}
+
+@media screen and (max-width: 580px){
+
+    /* Profissional: a foto passa a ocupar 80% da largura */
+    section.professional {
+        padding-top: 80%;
+        background-size: 80% auto;
+    }
+
+    section.videos .box-video {
+        width: 100%;
+        padding-top: calc(100% * 0.6);
+    }
+
+    .w50 {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 480px){
+
+    header .logo img {
+        width: 200px;
+    }
+}
